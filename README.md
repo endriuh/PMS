@@ -7,7 +7,7 @@
 ## Pobieranie
 
 Gotowe wersje są na stronie **[Releases](https://github.com/endriuh/PMS/releases)**.
-Kod źródłowy nie jest tu udostępniany.
+<br>Kod źródłowy nie jest tu udostępniany.
 
 ### Linux
 
@@ -36,4 +36,4 @@ W przygotowaniu.
 
 ## Instrukcja
 
-W przygotowaniu.
+Jest już w języku polskim i angielskim.
