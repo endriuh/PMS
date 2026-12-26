@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polityka prywatności aplikacji PMS</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:44rem;margin:0 auto;padding:1.5rem;color:#1c2b31;background:#fff}h1,h2{color:#2a7591;line-height:1.25}a{color:#2a7591}@media(prefers-color-scheme:dark){body{color:#e3eaed;background:#14191c}h1,h2,a{color:#7cc4de}}</style>
+</head>
+<body>
+<p><a href="privacy_en.html">English</a></p>
+<h1>Polityka prywatności aplikacji PMS</h1>
+<p>Obowiązuje od 26 grudnia 2026 r.</p>
+<p>Polityka dotyczy aplikacji PMS (Production Management System, identyfikator <code>pl.pms.pms_app</code>).
+Wydaje ją endriuh, nazywany dalej autorem.</p>
+
+<h2>Najważniejsze</h2>
+<ul>
+<li>Aplikacja nie ma własnego serwera ani kont użytkowników. Autor nie otrzymuje danych z Twojego magazynu i nie ma do nich dostępu.</li>
+<li>Dane magazynu leżą w folderze, który wskazujesz na swoim urządzeniu.</li>
+<li>Na telefonach aplikacja pokazuje reklamy Google AdMob, a Google przetwarza w związku z tym dane opisane niżej. Na komputerach reklam nie ma.</li>
+</ul>
+
+<h2>Dane magazynu</h2>
+<p>Produkty, komponenty, zamówienia, raporty oraz wpisane przez Ciebie dane klientów i autora zapisują się tylko w plikach
+na Twoim urządzeniu. Magazyn możesz zabezpieczyć hasłem; pliki są wtedy szyfrowane (AES-256-GCM).
+Jeżeli wpisujesz dane innych osób, np. klientów, to Ty odpowiadasz za ich przetwarzanie.</p>
+
+<h2>Synchronizacja z GitHub lub Bitbucket</h2>
+<p>Jest opcjonalna i domyślnie wyłączona. Po jej włączeniu aplikacja wysyła pliki magazynu bezpośrednio do Twojego
+repozytorium w wybranym serwisie, przez szyfrowane połączenie. Pliki są zaszyfrowane hasłem magazynu, zanim opuszczą urządzenie.
+Jawny jest tylko ogólny opis zmiany, np. „Dodano zamówienie”, oraz jej czas. Token dostępu leży w bezpiecznym schowku systemu
+i trafia tylko do wybranego serwisu. Serwis przetwarza dane według własnych zasad:
+<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>,
+<a href="https://www.atlassian.com/legal/privacy-policy">Bitbucket (Atlassian)</a>.</p>
+
+<h2>Aparat</h2>
+<p>Służy tylko do skanowania kodów kreskowych. Obraz jest przetwarzany na urządzeniu, nie jest zapisywany ani wysyłany.
+Na Androidzie kody rozpoznaje biblioteka Google ML Kit. Może ona wysyłać do Google dane diagnostyczne i statystyki użycia:
+model urządzenia, wersję systemu i aplikacji, identyfikator instalacji, czas działania i kody błędów,
+ale nie obraz ani treść kodu.</p>
+
+<h2>Reklamy (tylko telefony)</h2>
+<p>Reklamy dostarcza Google AdMob. Pakiet reklam Google zbiera i udostępnia:</p>
+<ul>
+<li>adres IP, z którego można oszacować ogólną lokalizację,</li>
+<li>interakcje z aplikacją i reklamami, np. uruchomienia i dotknięcia,</li>
+<li>dane diagnostyczne, np. awarie, czas uruchamiania i zużycie energii,</li>
+<li>identyfikatory urządzenia, w tym identyfikator reklamowy.</li>
+</ul>
+<p>Służą one do wyświetlania reklam, analizy i ochrony przed oszustwami. Dane magazynu nie są przekazywane do reklam.
+W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii aplikacja najpierw pyta o zgodę.
+Decyzję możesz zmienić w ustawieniach aplikacji, w panelu „Reklamy”. Identyfikator reklamowy możesz zresetować lub usunąć
+w ustawieniach telefonu. Więcej: <a href="https://policies.google.com/technologies/partner-sites?hl=pl">jak Google wykorzystuje dane</a>,
+<a href="https://policies.google.com/privacy?hl=pl">polityka prywatności Google</a>.</p>
+
+<h2>Przechowywanie i usuwanie danych</h2>
+<p>Autor nie przechowuje żadnych danych użytkowników. Dane magazynu usuniesz, kasując jego folder na urządzeniu,
+a dane w repozytorium, usuwając repozytorium w serwisie GitHub lub Bitbucket. Odinstalowanie aplikacji usuwa jej ustawienia,
+klucze i tokeny, ale zostawia foldery magazynów. O dostęp do danych zebranych przez Google lub ich usunięcie trzeba zwrócić się do Google.</p>
+
+<h2>Twoje prawa</h2>
+<p>Zgodnie z RODO masz prawo dostępu do danych, ich poprawienia, usunięcia, ograniczenia przetwarzania i przenoszenia,
+prawo sprzeciwu, prawo wycofania zgody w dowolnej chwili oraz prawo skargi do organu nadzorczego
+(w Polsce: Prezesa Urzędu Ochrony Danych Osobowych).</p>
+
+<h2>Dzieci</h2>
+<p>Aplikacja jest przeznaczona dla dorosłych prowadzących magazyn lub produkcję i nie jest kierowana do dzieci.</p>
+
+<h2>Zmiany i kontakt</h2>
+<p>Nowa wersja polityki pojawi się na tej stronie z nową datą. W sprawach prywatności napisz na adres e-mail podany
+na stronie aplikacji w Google Play albo przez <a href="https://github.com/endriuh/PMS/issues">stronę projektu</a>
+(zgłoszenia są publiczne, więc nie podawaj w nich danych osobowych).</p>
+</body>
+</html>
