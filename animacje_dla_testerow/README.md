@@ -20,7 +20,7 @@ Nie klikaj opcji opuszczenia testu („Leave test program”).
 
 <img src="0_instalacja.gif" width="320" alt="Instalacja aplikacji">
 
-Wolisz bez animacji? [Wszystkie kroki na jednym obrazku](0_instalacja.png)
+Wolisz bez animacji? [Wszystkie kroki na jednym obrazku](../obrazki_dla_tester%C3%B3w/0_instalacja.png)
 
 ## 1. Nowy magazyn z przykładowymi danymi
 
